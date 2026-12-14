@@ -15,14 +15,14 @@ The interesting part was keeping controls usable when the phone rotated. A layou
 | Layer | Changes |
 | --- | --- |
 | Lawnchair | Custom icons, dock search and a gray wallpaper shared with the lock screen |
-| Android SystemUI | Resource overlays, translucent controls and a charging ring |
+| System UI and utilities | Resource overlays, translucent controls and a separate charging ring app |
 | Apps | Targeted styling for individual interfaces, including keyboard and focus adjustments |
 
 ## What testing on the A11 caught
 
 **Music playback.** In landscape, the previous and next buttons had touch targets just 5 and 2 pixels wide. I expanded the player panel into the available space. On the next pass, the four controls each measured 63 pixels across, and the seek bar had 339 pixels of usable width.
 
-**Gallery.** The details sheet initially opened only 112 pixels high in landscape. It showed the date and part of the time. Opening the sheet expanded made room for the description. I checked that a swipe revealed the metadata and that closing the sheet returned to the photo.
+**Gallery.** The details sheet initially opened only 112 pixels high in landscape. It showed the date and part of the time. Opening the sheet in its expanded state made room for the description. I checked that a swipe revealed the metadata and that closing the sheet returned to the photo.
 
 **Accessibility.** A screen reader announced the dialer's delete key as “Back.” I changed the label to describe the action of deleting a digit. In the browser, I also adjusted the keyboard behavior so the cancel button remained reachable during an in-page search.
 
