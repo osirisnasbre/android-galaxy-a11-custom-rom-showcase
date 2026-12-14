@@ -51,6 +51,10 @@ The display measures 720 × 1560 pixels in portrait. Rotating it gives the playe
 
 I expanded the player panel into the available space and repeated the measurement on the device. The four controls now measured **63 pixels across each**, and the seek bar had **339 pixels of usable width**. Those measurements describe the retest on this screen. They are a useful reference for detecting a regression if a later layout change shrinks the controls again.
 
+<img src="previews/landscape-player.webp" width="430" alt="Landscape player before and after expanding the panel. The lower view exposes the seek bar and playback controls.">
+
+*The same player before the layout change (top) and after it (bottom).*
+
 ```mermaid
 xychart-beta
     title "Landscape touch target width"
@@ -98,6 +102,10 @@ AudioFX gave me another useful case. With its output selector open, a gesture fr
 AudioFX still showed a blue cast after other surfaces had moved to neutral gray. I changed the shared background asset itself and reloaded the app process. Sampling the affected area again showed a monochrome result in both orientations. Reloading the process helped distinguish the image already on screen from the resource the updated app would load.
 
 I also tried a static build of Inter. After restoring Android's original Roboto and restarting the phone, I could open the VLC and Firefox listings in the Play Store again. Because the font change and restart happened together, that observation alone cannot isolate the cause. I kept Roboto in the final configuration and recorded the two listings as concrete checks for any future typography change.
+
+![White status icons on a dark background in Music and on a lighter background in Settings](previews/status-bar.webp)
+
+*Status bar comparison on the Galaxy A11. The same white icons are harder to read against the lighter surface.*
 
 ### Choosing where the original colors should survive
 
