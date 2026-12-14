@@ -1,23 +1,21 @@
-[Portfolio](https://github.com/osirisnasbre)  /  [Themes](https://github.com/users/osirisnasbre/projects/6)
+[Portfolio](https://github.com/osirisnasbre)  /  [Mobile Modding](https://github.com/users/osirisnasbre/projects/11)  /  [Themes](https://github.com/users/osirisnasbre/projects/6)
 
-# Galaxy A11 Custom ROM
+# Galaxy A11 — Custom ROM & System Customization
 
-**Technology** · Android, LineageOS, Lawnchair, Iconify
+I built a Liquid Glass theme for a Samsung Galaxy A11 running a TrebleDroid build of LineageOS 21 (Android 14). My work covers the launcher, system UI and selected apps. The underlying ROM comes from the Android community.
 
-## Overview
+## One theme across three layers
 
-A gray wallpaper connects the lock screen and home screen on the Galaxy A11. The launcher pairs a custom icon set with Android’s standard typeface. The dock keeps search close at hand and opens Google in the browser.
+| Layer | Changes |
+| --- | --- |
+| Lawnchair | Custom icons, dock search and a gray wallpaper shared with the lock screen |
+| Android SystemUI | Resource overlays, translucent controls and a charging ring |
+| Apps | Targeted styling for individual interfaces, including keyboard and focus adjustments |
 
-The visual treatment extends beyond the launcher into apps and system controls. A charging ring gives power feedback its own place in the design, alongside the everyday details of icons, shortcuts and gestures.
+## Why I kept Roboto
 
-## Design challenge
+I tried a static build of Inter. After switching back to Android’s original Roboto and restarting the device, the VLC and Firefox pages opened again in the Play Store. I kept Roboto in the final setup.
 
-Android draws the home screen, system controls and app interfaces through separate components. Changing the launcher alone would leave much of the experience untouched. The project combines launcher preferences, resource overlays and targeted app styling. Keeping the system typeface gives labels a familiar appearance as you move between those surfaces.
+The configuration combines Iconify and Magisk with targeted Xposed modules managed through Vector. Installing the apps alone would leave parts of the theme inactive.
 
-## Why there is no download
-
-The working setup relies on overlays registered with a particular Android build. Installing the archived apps alone would leave those overlays inactive. The device backup therefore stays private, and this page documents the resulting design.
-
----
-
-**Project showcase** · This repository contains only the project description. The source and release files are private.
+**Scope** · The private archive documents the theme and device settings. It excludes the ROM image, boot partitions and recovery images.
