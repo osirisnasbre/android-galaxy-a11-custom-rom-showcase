@@ -1,6 +1,6 @@
 [Portfolio](https://github.com/osirisnasbre)  /  [Themes](https://github.com/users/osirisnasbre/projects/6)
 
-# Galaxy A11 Jailbreak
+# Galaxy A11 Custom ROM
 
 **Technology** · Android, LineageOS, Lawnchair, Iconify
 
