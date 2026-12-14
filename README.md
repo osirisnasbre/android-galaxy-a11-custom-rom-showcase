@@ -1,6 +1,6 @@
 [Portfolio](https://github.com/osirisnasbre)  /  [Themes](https://github.com/users/osirisnasbre/projects/6)
 
-# Liquid Glass for Galaxy A11
+# Galaxy A11 Jailbreak
 
 **Technology** · Android, LineageOS, Lawnchair, Iconify
 
