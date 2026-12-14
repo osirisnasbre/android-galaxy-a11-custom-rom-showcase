@@ -4,6 +4,12 @@
 
 I built a Liquid Glass theme for a Samsung Galaxy A11 running a TrebleDroid build of LineageOS 21 (Android 14). My work covers the launcher, system UI and selected apps. The underlying ROM comes from the Android community.
 
+## Designing for the phone in my hand
+
+The reference device is a Galaxy A11 SM-A115M with a 720 × 1560 display. On the home screen, a gray wallpaper ties the lock screen to the launcher. A custom icon set sits above a dock with a search field. The same neutral colors carry through to the system controls, where the charging ring and volume indicators need to remain easy to read.
+
+The interesting part was keeping controls usable when the phone rotated. A layout could look finished in portrait and still leave almost no room for a button in landscape.
+
 ## One theme across three layers
 
 | Layer | Changes |
@@ -11,6 +17,14 @@ I built a Liquid Glass theme for a Samsung Galaxy A11 running a TrebleDroid buil
 | Lawnchair | Custom icons, dock search and a gray wallpaper shared with the lock screen |
 | Android SystemUI | Resource overlays, translucent controls and a charging ring |
 | Apps | Targeted styling for individual interfaces, including keyboard and focus adjustments |
+
+## What testing on the A11 caught
+
+**Music playback.** In landscape, the previous and next buttons had touch targets just 5 and 2 pixels wide. I expanded the player panel into the available space. On the next pass, the four controls each measured 63 pixels across, and the seek bar had 339 pixels of usable width.
+
+**Gallery.** The details sheet initially opened only 112 pixels high in landscape. It showed the date and part of the time. Opening the sheet expanded made room for the description. I checked that a swipe revealed the metadata and that closing the sheet returned to the photo.
+
+**Accessibility.** A screen reader announced the dialer's delete key as “Back.” I changed the label to describe the action of deleting a digit. In the browser, I also adjusted the keyboard behavior so the cancel button remained reachable during an in-page search.
 
 ## Why I kept Roboto
 
