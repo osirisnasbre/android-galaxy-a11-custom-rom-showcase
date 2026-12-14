@@ -42,7 +42,14 @@ I built this Liquid Glass customization on a Samsung Galaxy A11 SM-A115M running
 
 ## From the lock screen to the first app
 
-I used a gray wallpaper across the lock screen and home screen. Unlocking the phone keeps the background familiar as the clock and shortcuts give way to app icons. In Lawnchair, a custom icon set sits above a dock with a search field. The system typeface keeps the labels familiar even when an app's artwork changes.
+I tested both the blue wallpaper shown here and a neutral gray background across the lock screen and home screen. Unlocking the phone keeps the background familiar as the clock and shortcuts give way to app icons. In Lawnchair, a custom icon set sits above a dock with a search field. The system typeface keeps the labels familiar even when an app's artwork changes.
+
+<p align="center">
+  <img src="previews/home.png" width="29%" alt="Galaxy A11 home screen with glass icons and search dock">
+  <img src="previews/volume.png" width="29%" alt="Android volume slider over the same home screen">
+</p>
+
+*The launcher with the volume panel closed and open.*
 
 That approach covers the first few seconds of using the phone. Opening an app changes who draws the interface. The launcher has no control over the sheet that displays a photo's metadata, the keyboard that covers part of a browser or the Android volume panel that appears over both. I treated each of those transitions as a separate place to check the design.
 
@@ -54,6 +61,10 @@ That approach covers the first few seconds of using the phone. Opening an app ch
 | App screens | Targeted interface changes | Touch targets, focus, navigation and rotation |
 
 The setup uses Iconify, Magisk and targeted Xposed modules managed through Vector. An installed package tells only part of the story. The active overlays and the processes selected for each module determine where the changes appear. That is why the configuration record matters alongside the artwork and compiled packages.
+
+| Lock screen in landscape | Clock app in timer mode |
+| --- | --- |
+| ![Landscape lock screen with clock and corner shortcuts](previews/lock.webp) | ![Landscape timer with time on the left and keypad on the right](previews/timer.webp) |
 
 ## Making the music player usable in landscape
 
