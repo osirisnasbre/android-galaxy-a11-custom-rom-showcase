@@ -17,6 +17,7 @@ I built this Liquid Glass customization on a Samsung Galaxy A11 SM-A115M running
 <details>
 <summary><strong>Contents</strong></summary>
 
+1. [Languages and tools](#languages-and-tools)
 1. [From the lock screen to the first app](#from-the-lock-screen-to-the-first-app)
 1. [Making the music player usable in landscape](#making-the-music-player-usable-in-landscape)
 1. [Deciding what should open expanded](#deciding-what-should-open-expanded)
@@ -29,6 +30,15 @@ I built this Liquid Glass customization on a Samsung Galaxy A11 SM-A115M running
 1. [What the audit covers](#what-the-audit-covers)
 
 </details>
+
+## Languages and tools
+
+| Area | Technology | Role in this project |
+| --- | --- | --- |
+| Interface behavior | Java and Xposed | Hooks adjust layouts and controls when Android or a supported app creates a view. |
+| Theme resources | XML and Android resource tools | App filters map launchable activities to themed icons. Android manifests describe each package. |
+| Build and signing | Shell, javac, AAPT2, zipalign and apksigner | The build scripts compile Java and Android resources, align the APK and sign it. |
+| Typography tests | Python and fontTools | A preparation script creates static Inter weights for comparison with Roboto while preserving the other font families and fallbacks. |
 
 ## From the lock screen to the first app
 
